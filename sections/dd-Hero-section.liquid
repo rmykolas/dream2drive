@@ -43,6 +43,9 @@
             <img src="{{ section.settings.left_button_icon | image_url: width: 40 }}" alt="arrow" />
           {% endif %}
         </a>
+        {%- if section.settings.left_button2_text != blank -%}
+          <a href="{{ section.settings.left_button2_link | default: '#' }}" class="dd-hero-btn2">{{ section.settings.left_button2_text }}</a>
+        {%- endif -%}
       </div>
     </div>
 
