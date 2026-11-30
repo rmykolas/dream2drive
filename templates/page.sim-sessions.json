@@ -1,0 +1,203 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "booking": {
+      "type": "dd-sim-sessions-hero",
+      "blocks": {
+        "rig_motion": {
+          "type": "rig",
+          "settings": {
+            "product": "motion-simuliatoriaus-sesija",
+            "title": "Motion simulator",
+            "price_text": "",
+            "price_suffix": "/ hour",
+            "features": "Motion platform reacts to braking, corners and kerbs\nThe most realistic way to drive without a track\nSessions from 1 to 3 hours",
+            "button_label": "Book session",
+            "highlight": true
+          }
+        },
+        "rig_static": {
+          "type": "rig",
+          "settings": {
+            "product": "statinio-simuliatoriaus-sesija",
+            "title": "Static simulator",
+            "price_text": "",
+            "price_suffix": "/ hour",
+            "features": "Professional cockpit, wheel and pedals\nPerfect for first-timers, practice and racing with friends\nSessions from 1 to 3 hours",
+            "button_label": "Book session",
+            "highlight": false
+          }
+        }
+      },
+      "block_order": [
+        "rig_motion",
+        "rig_static"
+      ],
+      "settings": {
+        "bg_image": "shopify://shop_images/Screenshot_2025-11-13_at_10.32.42.png",
+        "heading": "Sim racing sessions",
+        "subheading": "Race on professional simulators at the Dream2Drive HQ. Pick your rig, choose a time and drive. No experience needed.",
+        "address": "Austėjos g. 2A, Naujasodžiai, Vilnius district",
+        "anchor_id": "book"
+      }
+    },
+    "expect": {
+      "type": "dd-sim-sessions-media-text",
+      "settings": {}
+    },
+    "friends": {
+      "type": "dd-sim-sessions-media-text",
+      "settings": {}
+    },
+    "coach": {
+      "type": "dd-sim-sessions-media-text",
+      "settings": {}
+    },
+    "gallery": {
+      "type": "dd-sim-sessions-gallery",
+      "blocks": {
+        "img_1": {
+          "type": "image",
+          "settings": {}
+        },
+        "img_2": {
+          "type": "image",
+          "settings": {}
+        },
+        "img_3": {
+          "type": "image",
+          "settings": {}
+        },
+        "img_4": {
+          "type": "image",
+          "settings": {}
+        },
+        "img_5": {
+          "type": "image",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "img_1",
+        "img_2",
+        "img_3",
+        "img_4",
+        "img_5"
+      ],
+      "settings": {
+        "heading": "Inside Dream2Drive"
+      }
+    },
+    "faq": {
+      "type": "dd-faqs",
+      "blocks": {
+        "faq_1": {
+          "type": "faq",
+          "settings": {
+            "question": "Do I need any experience?",
+            "answer": "No. Our team sets everything up and shows you the controls before you start. Experienced sim racers can adjust the car and settings to their liking."
+          }
+        },
+        "faq_2": {
+          "type": "faq",
+          "settings": {
+            "question": "What is the difference between motion and static simulators?",
+            "answer": "A motion simulator moves with the car, so you feel braking, cornering and kerbs. A static simulator has a professional wheel, pedals and screens, without the moving platform."
+          }
+        },
+        "faq_3": {
+          "type": "faq",
+          "settings": {
+            "question": "How long is a session?",
+            "answer": "You can book 1, 2 or 3 hours."
+          }
+        },
+        "faq_4": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I pay at the venue?",
+            "answer": "Yes. You can pay online when booking or pay on site when you arrive."
+          }
+        },
+        "faq_5": {
+          "type": "faq",
+          "settings": {
+            "question": "Can I reschedule or cancel my booking?",
+            "answer": "Yes. Use the link in your booking confirmation email, or contact us."
+          }
+        },
+        "faq_6": {
+          "type": "faq",
+          "settings": {
+            "question": "Where are you located?",
+            "answer": "Dream2Drive HQ, Austėjos g. 2A, Naujasodžiai, Vilnius district."
+          }
+        }
+      },
+      "block_order": [
+        "faq_1",
+        "faq_2",
+        "faq_3",
+        "faq_4",
+        "faq_5",
+        "faq_6"
+      ],
+      "settings": {
+        "title": "FAQ"
+      }
+    },
+    "cta": {
+      "type": "dd-accademy",
+      "blocks": {
+        "b1": {
+          "type": "bullet",
+          "settings": {
+            "text": "Motion and static simulators"
+          }
+        },
+        "b2": {
+          "type": "bullet",
+          "settings": {
+            "text": "Sessions from 1 to 3 hours"
+          }
+        },
+        "b3": {
+          "type": "bullet",
+          "settings": {
+            "text": "Pay online or at the venue"
+          }
+        }
+      },
+      "block_order": [
+        "b1",
+        "b2",
+        "b3"
+      ],
+      "settings": {
+        "bg_image": "shopify://shop_images/493594133_1279839104149497_1526799214720047924_n_6886be52-7e0d-4c1a-8ea9-47e053efa522.jpg",
+        "title": "Ready to race?",
+        "description": "Pick a rig, choose your time and we will have the car ready for you.",
+        "button_label": "BOOK NOW",
+        "button_link": "/pages/sim-racing-sessions#book",
+        "button_icon": "shopify://shop_images/flag.svg"
+      }
+    }
+  },
+  "order": [
+    "booking",
+    "expect",
+    "friends",
+    "coach",
+    "gallery",
+    "faq",
+    "cta"
+  ]
+}
