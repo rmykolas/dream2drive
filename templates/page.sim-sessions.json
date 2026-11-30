@@ -12,6 +12,19 @@
     "booking": {
       "type": "dd-sim-sessions-hero",
       "blocks": {
+        "rig_qRVf3c": {
+          "type": "rig",
+          "settings": {
+            "product": "",
+            "title": "Race engineer session",
+            "price_text": "€200",
+            "price_suffix": "/ session",
+            "features": "One-on-one session with a Dream2Drive race engineer\nData-driven feedback on braking, racing lines and car setup\nBuilt for drivers who want to find real lap time",
+            "button_label": "Book session",
+            "button_link": "https://dream2drive.lt?bookeasy-type=service&bookeasy-id=uUpdUtBqZinsQtywFmDqT7",
+            "highlight": false
+          }
+        },
         "rig_motion": {
           "type": "rig",
           "settings": {
@@ -21,6 +34,7 @@
             "price_suffix": "/ hour",
             "features": "Motion platform reacts to braking, corners and kerbs\nThe most realistic way to drive without a track\nSessions from 1 to 3 hours",
             "button_label": "Book session",
+            "button_link": "https://dream2drive.lt?bookeasy-type=service&bookeasy-id=bpJ5YPHJP4uhUraKi84DTc",
             "highlight": true
           }
         },
@@ -33,11 +47,13 @@
             "price_suffix": "/ hour",
             "features": "Professional cockpit, wheel and pedals\nPerfect for first-timers, practice and racing with friends\nSessions from 1 to 3 hours",
             "button_label": "Book session",
+            "button_link": "https://dream2drive.lt?bookeasy-type=service&bookeasy-id=jHWX5mqroiy5AtfZszjJTU",
             "highlight": false
           }
         }
       },
       "block_order": [
+        "rig_qRVf3c",
         "rig_motion",
         "rig_static"
       ],
