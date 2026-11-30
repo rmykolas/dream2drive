@@ -205,6 +205,16 @@
         "button_link": "/pages/sim-racing-sessions#book",
         "button_icon": "shopify://shop_images/flag.svg"
       }
+    },
+    "custom_liquid_qBPGdx": {
+      "type": "custom-liquid",
+      "name": "t:sections.custom-liquid.presets.name",
+      "settings": {
+        "custom_liquid": "<style>\nbookeasy-widget .bookeasy-widget-content-v2{border-radius:0!important;font-family:'Roboto Condensed',sans-serif!important;border-top:4px solid #66c2a4!important}\nbookeasy-widget .bookeasy-header-container{background:#282C37!important}\nbookeasy-widget .bookeasy-title,bookeasy-widget .bookeasy-title *{color:#fff!important;text-transform:uppercase;font-weight:600!important}\nbookeasy-widget .bookeasy-close-button,bookeasy-widget .bookeasy-close-button *{color:#fff!important;fill:#fff!important;stroke:#fff!important}\nbookeasy-widget .bookeasy-product-card,bookeasy-widget .bookeasy-v2-selection{border-radius:0!important}\nbookeasy-widget button{border-radius:0!important;text-transform:uppercase;font-family:'Roboto Condensed',sans-serif!important;font-weight:600!important}\nbookeasy-widget .bookeasy-product-book-button,bookeasy-widget .bookeasy-next-btn{background:#66c2a4!important;color:#282C37!important;border-color:#66c2a4!important}\nbookeasy-widget .bookeasy-product-book-button:hover,bookeasy-widget .bookeasy-next-btn:hover{background:#B6E3D9!important}\nbookeasy-widget .bookeasy-back-btn{background:transparent!important;color:#282C37!important;border:2px solid #282C37!important}\nbookeasy-widget [class*=\"selected\"],bookeasy-widget [class*=\"active\"]{border-color:#66c2a4!important}\n</style>",
+        "color_scheme": "",
+        "padding_top": 40,
+        "padding_bottom": 52
+      }
     }
   },
   "order": [
@@ -214,6 +224,7 @@
     "coach",
     "gallery",
     "faq",
-    "cta"
+    "cta",
+    "custom_liquid_qBPGdx"
   ]
 }
